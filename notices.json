@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "부산 중소기업 디지털 전환 지원", "region": "부산", "max_employees": 50, "deadline": "2027-01-15"},
+  {"id": 2, "title": "서울 스타트업 AI 바우처", "region": "서울", "max_employees": 30, "deadline": "2027-01-20"},
+  {"id": 3, "title": "전국 소상공인 온라인 판로 지원", "region": "전국", "max_employees": 10, "deadline": "2026-12-31"},
+  {"id": 4, "title": "부산 제조기업 스마트공장 구축", "region": "부산", "max_employees": 100, "deadline": "2027-02-01"}
+]
