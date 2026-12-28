@@ -13,4 +13,4 @@
 
 ## 배운 것
 - 12/16: Git/GitHub 기본 흐름 (clone, commit, push, branch)
-git checkout -b docs/add-goal   # 새 branch 만들고 이동
+- branch를 만들고 main에 합치기
