@@ -13,4 +13,5 @@
 
 ## 배운 것
 - 12/16: Git/GitHub 기본 흐름 (clone, commit, push, branch)
-- branch를 만들고 main에 합치기
+
+- 12/17: Python 함수·리스트·딕셔너리, JSON 파일 읽기, 예외 처리, 가상환경

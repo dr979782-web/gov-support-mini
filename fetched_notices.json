@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "source": "JSONPlaceholder",
+    "summary": "quia et suscipit\nsuscipit recu"
+  },
+  {
+    "id": 2,
+    "title": "qui est esse",
+    "source": "JSONPlaceholder",
+    "summary": "est rerum tempore vitae\nsequi "
+  },
+  {
+    "id": 3,
+    "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+    "source": "JSONPlaceholder",
+    "summary": "et iusto sed quo iure\nvoluptat"
+  },
+  {
+    "id": 4,
+    "title": "eum et est occaecati",
+    "source": "JSONPlaceholder",
+    "summary": "ullam et saepe reiciendis volu"
+  },
+  {
+    "id": 5,
+    "title": "nesciunt quas odio",
+    "source": "JSONPlaceholder",
+    "summary": "repudiandae veniam quaerat sun"
+  }
+]
